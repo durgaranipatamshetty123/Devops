@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="insta.css">
+    
+</head>
+<body>
+    
+    <div class="img">
+    <img class="img2" src="instapng.jpeg" alt="instagram">
+    </div>
+
+    
+    <div>
+        <div class="input">
+            <input id="user"  type ="text" placeholder="username,email,mobile number"><br>
+            <input id="pass"  type ="password" placeholder="Password"><br>
+            <button id="login">Log in</button>
+
+        </div>
+        <a class="for" href="www.gmail.com" target="main" alt="www.gmail.com">forget password?</a>
+        <div class="newacnt">
+            <button id="me"> Create new account</button>
+        </div>
+
+    </div>
+    <footer> </footer>
+</body>
+</html>
